@@ -175,25 +175,29 @@ See `docs/DEMO.md`. In short:
 
 ---
 
+---
+
+---
+
 ## 📸 Website Screenshots
 
 ### 1. Admin Dashboard
-![Admin Dashboard](screenshots/admin_dashboard.png)
+![Admin Dashboard](screenshots/admin_dashboard.jpeg)
 
 ### 2. Citizen Complaint Dashboard
-![Citizen Complaint Dashboard](screenshots/citizen_complaint_dashboard.png)
+![Citizen Complaint Dashboard](screenshots/citizen_complaint_dashboard.jpeg)
 
 ### 3. Citizen Information
-![Citizen Information](screenshots/citizen_info.png)
+![Citizen Information](screenshots/citizen_info.jpeg)
 
 ### 4. Citizens Agent LLM
-![Citizens Agent LLM](screenshots/citizens_agent_llm.png)
+![Citizens Agent LLM](screenshots/citizens_agent_llm.jpeg)
 
 ### 5. Department Dashboard
-![Department Dashboard](screenshots/department_dashboard.png)
+![Department Dashboard](screenshots/department_dashboard.jpeg)
 
 ### 6. Department Issue Box
-![Department Issue Box](screenshots/department_issue_box.png)
+![Department Issue Box](screenshots/department_issue_box.jpeg)
 
 ### 7. Issue Statistics
-![Issue Statistics](screenshots/issue_statistics.png)
+![Issue Statistics](screenshots/issue_statistics.jpeg)
