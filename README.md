@@ -171,3 +171,29 @@ See `docs/DEMO.md`. In short:
 - `docs/NOVELTY.md` – how to explain and defend the research contributions
 - `docs/ROADMAP.md` – phase-by-phase plan and what to build next
 - `docs/DEMO.md` – the full demonstration script
+
+
+---
+
+## 📸 Website Screenshots
+
+### 1. Admin Dashboard
+![Admin Dashboard](screenshots/admin_dashboard.png)
+
+### 2. Citizen Complaint Dashboard
+![Citizen Complaint Dashboard](screenshots/citizen_complaint_dashboard.png)
+
+### 3. Citizen Information
+![Citizen Information](screenshots/citizen_info.png)
+
+### 4. Citizens Agent LLM
+![Citizens Agent LLM](screenshots/citizens_agent_llm.png)
+
+### 5. Department Dashboard
+![Department Dashboard](screenshots/department_dashboard.png)
+
+### 6. Department Issue Box
+![Department Issue Box](screenshots/department_issue_box.png)
+
+### 7. Issue Statistics
+![Issue Statistics](screenshots/issue_statistics.png)
