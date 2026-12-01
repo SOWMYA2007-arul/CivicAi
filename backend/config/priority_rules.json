@@ -1,0 +1,194 @@
+{
+  "_comment": "Rule-based safety checks. Phrases are matched against the NORMALIZED (canonical English) text produced by the Tanglish/Tamil normalizer, so one rule covers Tamil, Tanglish and English. Emergency results always require human review.",
+  "emergency": [
+    {
+      "id": "exposed_wire",
+      "all": [
+        "wire"
+      ],
+      "any": [
+        "exposed",
+        "fallen",
+        "cut",
+        "hanging",
+        "broken",
+        "sparking",
+        "spark"
+      ],
+      "reason": "Exposed or fallen electric wire"
+    },
+    {
+      "id": "electric_pole_fallen",
+      "all": [
+        "electric pole"
+      ],
+      "any": [
+        "fallen",
+        "tilted",
+        "broken",
+        "collapsed"
+      ],
+      "reason": "Fallen or tilted electric pole"
+    },
+    {
+      "id": "electric_shock",
+      "any_phrase": [
+        "electric shock",
+        "current shock",
+        "shock"
+      ],
+      "reason": "Risk of electric shock"
+    },
+    {
+      "id": "open_manhole",
+      "any_phrase": [
+        "open manhole",
+        "manhole open",
+        "manhole without lid",
+        "manhole lid",
+        "without lid"
+      ],
+      "reason": "Open manhole"
+    },
+    {
+      "id": "tree_on_road_blocking",
+      "all": [
+        "tree",
+        "fallen"
+      ],
+      "any": [
+        "vehicle",
+        "house",
+        "wire",
+        "blocking",
+        "blocked",
+        "blockage",
+        "car",
+        "people"
+      ],
+      "reason": "Fallen tree blocking road or on property/wires"
+    },
+    {
+      "id": "sewage_flooding_house",
+      "reason": "Sewage/drain water entering houses",
+      "any_phrase": [
+        "inside house",
+        "entering houses",
+        "entering house"
+      ]
+    },
+    {
+      "id": "accident",
+      "any_phrase": [
+        "accident",
+        "injured",
+        "fell down",
+        "people fell"
+      ],
+      "reason": "Accident or injury reported"
+    },
+    {
+      "id": "dog_bite",
+      "any_phrase": [
+        "dog bite",
+        "bit a child",
+        "bitten",
+        "bite",
+        "dog bit"
+      ],
+      "reason": "Animal bite reported"
+    }
+  ],
+  "high": [
+    {
+      "id": "near_school",
+      "any_phrase": [
+        "school",
+        "college"
+      ],
+      "reason": "Near a school/college"
+    },
+    {
+      "id": "near_hospital",
+      "any_phrase": [
+        "hospital",
+        "clinic"
+      ],
+      "reason": "Near a hospital"
+    },
+    {
+      "id": "multiple_assets",
+      "any_phrase": [
+        "multiple",
+        "many",
+        "all streetlights",
+        "whole street",
+        "entire street",
+        "full street",
+        "entire area"
+      ],
+      "reason": "Multiple assets / wide area affected"
+    },
+    {
+      "id": "big_pothole",
+      "all": [
+        "pothole"
+      ],
+      "any": [
+        "deep",
+        "large",
+        "huge"
+      ],
+      "reason": "Large/deep pothole"
+    },
+    {
+      "id": "mosquito_health",
+      "any_phrase": [
+        "mosquito",
+        "disease",
+        "fever",
+        "dengue"
+      ],
+      "reason": "Public health risk"
+    },
+    {
+      "id": "main_road",
+      "any_phrase": [
+        "on the main road",
+        "heavy traffic",
+        "traffic very",
+        "highway",
+        "junction",
+        "traffic signal"
+      ],
+      "reason": "Busy main road"
+    },
+    {
+      "id": "no_water_supply",
+      "any_phrase": [
+        "no water",
+        "drinking water"
+      ],
+      "reason": "Drinking water affected"
+    },
+    {
+      "id": "children_elderly",
+      "any_phrase": [
+        "children",
+        "kids",
+        "elderly",
+        "old people"
+      ],
+      "reason": "Vulnerable people affected"
+    }
+  ],
+  "duration_high_days": {
+    "garbage": 3,
+    "drainage": 3,
+    "water_leakage": 3,
+    "streetlight": 7,
+    "road_damage": 14,
+    "default": 10
+  },
+  "group_size_high": 5
+}

@@ -1,0 +1,14 @@
+{
+  "_comment": "Deadlines are in HOURS (decimals allowed). For a live demo set e.g. ack_hours 0.02 (~1 minute). Rules are applied in order; a complaint escalates to a rule's level once that rule's deadline + grace_hours has passed.",
+  "sla_hours": {
+    "emergency": { "ack_hours": 2, "resolve_hours": 24 },
+    "high": { "ack_hours": 12, "resolve_hours": 72 },
+    "normal": { "ack_hours": 48, "resolve_hours": 168 }
+  },
+  "rules": [
+    { "level": 1, "trigger": "ack_overdue", "grace_hours": 0, "escalate_to": "dept_head", "description": "Not acknowledged within the acknowledgement deadline" },
+    { "level": 2, "trigger": "resolve_overdue", "grace_hours": 0, "escalate_to": "dept_head", "description": "Not resolved within the resolution deadline" },
+    { "level": 3, "trigger": "resolve_overdue", "grace_hours": 48, "escalate_to": "admin", "description": "Still unresolved 48 hours after the resolution deadline" }
+  ],
+  "check_interval_minutes": 5
+}

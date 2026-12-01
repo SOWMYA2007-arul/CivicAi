@@ -1,0 +1,35 @@
+# Local development services. Start with:  docker compose up -d
+# PostgreSQL 16 on localhost:5432 and pgAdmin on http://localhost:5050
+services:
+  db:
+    image: postgres:16
+    container_name: civicai-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: civicai
+      POSTGRES_PASSWORD: civicai_dev_password
+      POSTGRES_DB: civicai
+    ports:
+      - "5433:5432"
+    volumes:
+      - civicai_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U civicai -d civicai"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: civicai-pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@civicai.demo
+      PGADMIN_DEFAULT_PASSWORD: admin123
+    ports:
+      - "5050:80"
+    depends_on:
+      - db
+
+volumes:
+  civicai_pgdata:

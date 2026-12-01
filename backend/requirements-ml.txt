@@ -1,0 +1,6 @@
+# OPTIONAL heavier AI components. Install AFTER requirements.txt.
+# On a laptop without an NVIDIA GPU install the CPU build of PyTorch first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+sentence-transformers>=3.0     # multilingual embeddings for duplicate detection (~470 MB model download on first use)
+faster-whisper>=1.0            # speech-to-text (Whisper "small" ~460 MB download on first use)
+# ultralytics>=8.2             # only needed after you train a civic-issue YOLO model (see ml/scripts/train_yolo_colab.py)

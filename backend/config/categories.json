@@ -1,0 +1,24 @@
+{
+  "_comment": "Configurable departments and category -> department mapping. Edit this file (or use the Admin dashboard) and restart / re-seed. Departments and officers are SIMULATED for the first version.",
+  "departments": [
+    { "code": "SAN", "name": "Sanitation Department", "description": "Solid waste collection and street cleaning" },
+    { "code": "ROAD", "name": "Roads Department", "description": "Road surface, potholes, footpaths" },
+    { "code": "ELEC", "name": "Electrical Department", "description": "Streetlights and municipal electrical poles" },
+    { "code": "WATER", "name": "Water Supply Department", "description": "Drinking water pipelines and leakages" },
+    { "code": "DRAIN", "name": "Drainage Department", "description": "Storm water drains and sewage lines" },
+    { "code": "PARKS", "name": "Parks and Horticulture Department", "description": "Trees, parks and green spaces" },
+    { "code": "VET", "name": "Veterinary Public Health Department", "description": "Stray animal related civic issues" },
+    { "code": "WORKS", "name": "Public Works Department", "description": "Public buildings, bus shelters, benches and other infrastructure" }
+  ],
+  "categories": [
+    { "code": "garbage", "name": "Garbage", "department": "SAN" },
+    { "code": "road_damage", "name": "Road damage / Pothole", "department": "ROAD" },
+    { "code": "streetlight", "name": "Streetlight", "department": "ELEC" },
+    { "code": "water_leakage", "name": "Water leakage", "department": "WATER" },
+    { "code": "drainage", "name": "Drainage / Sewage", "department": "DRAIN" },
+    { "code": "fallen_tree", "name": "Fallen tree", "department": "PARKS" },
+    { "code": "stray_animals", "name": "Stray animals", "department": "VET" },
+    { "code": "public_infrastructure", "name": "Public infrastructure", "department": "WORKS" },
+    { "code": "other", "name": "Other civic issue", "department": "WORKS" }
+  ]
+}
